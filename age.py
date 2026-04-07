@@ -12,6 +12,7 @@ def calculate_age():
     elif current_date.month == dob_stripped.month and current_date.day < dob_stripped.day:
         age -= 1
     print(age)
+    return age
 
 
 calculate_age()
